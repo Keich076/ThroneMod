@@ -68,3 +68,7 @@ Solution:
 
 **Where are the downloadable route profiles/rulesets coming from?**<br/>
 They are located at the [routeprofiles](https://github.com/throneproj/routeprofiles) repository.
+
+## OpenWRT + v2RayA
+
+For a practical Russia GeoIP setup guide (`geoip:ru`) and exact database download URLs, see [`docs/openwrt-v2raya-geoip-ru.md`](docs/openwrt-v2raya-geoip-ru.md).
